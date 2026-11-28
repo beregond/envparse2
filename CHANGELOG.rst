@@ -1,6 +1,11 @@
 CHANGELOG
 =========
 
+Unreleased
+----------
+
+- Dropped support for Python 3.9, 3.10, pypy-3.9 and pypy-3.10; added 3.14 and 3.15.
+
 1.0.0
 -----
 
